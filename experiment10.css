@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.navbar {
+    background: #222;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.links a, .actions a {
+    color: white;
+    text-decoration: none;
+}
+
+.actions {
+    display: flex;
+    gap: 20px;
+}
+
+#menu, .hamburger {
+    display: none;
+}
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    .links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 45px;
+        left: 0;
+        width: 100%;
+        background: #333;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    #menu:checked ~ .links {
+        display: flex;
+    }
+
+    .actions {
+        gap: 10px;
+    }
+}
